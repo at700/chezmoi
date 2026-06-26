@@ -1,0 +1,13 @@
+vim9script
+
+# Enable syntax highlighting
+syntax on
+
+# Tell Vim you are using a dark terminal background
+&background = 'dark'
+
+# Enable filetype detection so Vim knows it's looking at an Apache config
+filetype plugin indent on
+
+# Enable 24-bit RGB color in the TUI (makes colors pop like in bat)
+&termguicolors = true

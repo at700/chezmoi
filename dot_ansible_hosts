@@ -1,0 +1,25 @@
+ungrouped:
+  children:
+    lxc:
+      hosts:
+        deb-1:
+          ansible_host: 10.0.3.11
+        deb-2:
+          ansible_host: 10.0.3.12
+        alma-1:
+          ansible_host: 10.0.3.17
+        alma-2:
+          ansible_host: 10.0.3.18
+      vars:
+        ansible_user: aman
+        ansible_ssh_private_key_file: ~/.ssh/id_ed25519
+    hyper_v:
+      hosts:
+        rhel-1:
+          ansible_host: 10.11.11.11
+        rhel-2:
+          ansible_host: 10.11.11.12
+      vars:
+        ansible_user: aman
+        ansible_ssh_private_key_file: ~/.ssh/id_ed25519
+        ansible_ssh_common_args: '-o ProxyJump=aman@10.0.0.21'
