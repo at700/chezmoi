@@ -1,0 +1,63 @@
+#---- Global settings
+Host *
+	ServerAliveInterval 30
+	ServerAliveCountMax 5
+
+Host broker-vm
+	HostName 10.35.212.253
+	User admin
+
+Host *
+	User aman
+
+Host oracle-vm
+	HostName 140.238.163.72
+	LocalForward 33890 127.0.0.1:3389
+	LocalForward 33891 10.0.0.21:3389
+
+# India servers
+Host debian
+	HostName 10.4.4.14
+Host git-server
+	HostName 10.4.4.29
+Host zabbix
+	HostName 10.4.4.31
+Host git
+	HostName 10.4.0.214
+
+# US Servers
+# Compression
+Host *
+	Compression yes
+Host fortigate
+	HostName 10.35.217.27
+Host genai
+	HostName 10.35.213.32
+Host US-ODC-GP-JUMP jump
+    HostName 10.35.213.50
+Host jumpp
+	HostName 157.151.211.28
+# MagicBox Servers
+Host US-ODC-MB-PRD01 mb_prod1
+    HostName 10.35.214.10
+Host US-ODC-MB-PRD02 mb_prod2
+    HostName 10.35.214.11
+Host US-ODC-MB-DEV01 mb_dev1
+    HostName 10.35.213.11
+Host US-ODC-MB-DEV02 mb_dev2
+    HostName 10.35.213.12
+Host US-ODC-MB-DEV03 mb_dev3
+    HostName 10.35.213.13
+Host US-ODC-MB-DEV04 mb_dev4
+    HostName 10.35.213.14
+Host US-ODC-MB-DEV05 mb_dev5
+    HostName 10.35.213.15
+Host US-ODC-MB-DEV06 mb_dev6
+    HostName 10.35.213.16
+Host US-ODC-MB-DEV07 mb_dev7
+    HostName 10.35.213.17
+Host US-ODC-MB-DEV08 mb_dev8
+    HostName 10.35.213.18
+Host US-ODC-MB-DEV09 mb_dev9
+    HostName 10.35.213.19
+

@@ -1,0 +1,8 @@
+Host aman-pc
+	HostName 10.0.0.21
+Host pi3
+	HostName 10.0.0.13
+Host pi4
+	HostName 10.0.0.14
+Host deb-1
+	HostName 10.0.3.11
