@@ -1,4 +1,4 @@
-{{- if eq .hostname "work-wsl" }}
+{{- if eq .chezmoi.hostname "work-wsl" }}
 {{ includeTemplate "work_ssh_config" . }}
 {{- else }}
 {{ includeTemplate "personal_ssh_config" . }}
